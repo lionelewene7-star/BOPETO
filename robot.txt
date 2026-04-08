@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bopeto-business.cd/sitemap.xml
